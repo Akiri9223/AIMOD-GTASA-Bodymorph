@@ -1,4 +1,4 @@
-# GTASABodyMorph
+<img width="1920" height="1080" alt="Screenshot 2026-11-28 15-57-09" src="https://github.com/user-attachments/assets/8395fe09-c0bb-41df-b56c-e2332ab17d35" /># GTASABodyMorph
 
 > 不改任何 DFF，通过运行时重映射 CJ 衣服网格的 `normal / fat / ripped` 混合权重，
 > 让瘦 CJ 更瘦、胖 CJ 更胖、肌肉 CJ 更壮；支持按部位单独调节和接缝羽化。
@@ -7,6 +7,20 @@ GTA San Andreas 里 CJ 的体型不是运行时形态键，而是重建模型时
 （`normal`、`fat`、`ripped`）按一组全局权重烘焙成一套。原版权重被限制在 `[0,1]`，
 所以最多只能到“原版最胖/最瘦”。本 mod 在混合前重映射权重，允许负权重和大于 1 的权重，
 从而在**不修改任何模型**的前提下把体型往两端外推。
+
+# 截图
+
+<img width="1920" height="1080" alt="Screenshot 2026-11-28 15-53-57" src="https://github.com/user-attachments/assets/e13b9700-cb2f-4789-a162-3a0a052fe736" />
+<img width="1920" height="1080" alt="Screenshot 2026-11-28 15-54-07" src="https://github.com/user-attachments/assets/bd3e35c7-d2d7-4881-b16b-38c65efe8cf5" />
+<img width="1920" height="1080" alt="Screenshot 2026-11-28 15-54-28" src="https://github.com/user-attachments/assets/640d5a5c-7f5d-4ea5-ad26-9b7887ade159" />
+<img width="1920" height="1080" alt="Screenshot 2026-11-28 15-54-56" src="https://github.com/user-attachments/assets/34debe31-a942-4a08-a721-0c4591284265" />
+<img width="1920" height="1080" alt="Screenshot 2026-11-28 15-53-57" src="https://github.com/user-attachments/assets/6cd57f5f-444e-4db6-860c-90e27d5240f2" />
+<img width="1920" height="1080" alt="Screenshot 2026-11-28 15-54-07" src="https://github.com/user-attachments/assets/7d3d5b92-bcec-4f14-b106-470fe21a8d65" />
+<img width="1920" height="1080" alt="Screenshot 2026-11-28 15-54-28" src="https://github.com/user-attachments/assets/db4b02a8-866a-4c9d-a366-f2a653ebed57" />
+<img width="1920" height="1080" alt="Screenshot 2026-11-28 15-54-56" src="https://github.com/user-attachments/assets/edb3d9c4-1427-4bf1-ab69-33241f4974ba" />
+<img width="1920" height="1080" alt="Screenshot 2026-11-28 15-57-09" src="https://github.com/user-attachments/assets/c9395a9a-e423-43b1-998a-d91829ad18f9" />
+
+
 
 ## 特性
 
