@@ -1,0 +1,14 @@
+# Build output
+build/
+.tmp/
+.vs/
+*.obj
+*.pdb
+*.ilk
+
+# Runtime logs
+*.log
+
+# Built binaries: attach to GitHub Releases instead of committing
+dist/*.asi
+dist/*.zip
